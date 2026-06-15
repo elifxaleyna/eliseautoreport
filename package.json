@@ -1,0 +1,10 @@
+{
+  "name": "eliseautoreport",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "npx serve . -p ${PORT:-80}"
+  },
+  "dependencies": {
+    "serve": "^14.0.0"
+  }
+}
